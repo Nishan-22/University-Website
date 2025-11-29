@@ -1,0 +1,74 @@
+.body{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+main {
+    padding: 1rem;
+}
+
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.ani {
+    animation: slideIn 2s;
+}
+.himg{
+    background-image:url('image/mult.jpg');
+    background-size: cover;
+    background-position: center;
+    margin:0;
+    padding:0;
+    height:500px; 
+    position: fixed;
+    width: 100%;
+}
+
+ #sidebar{
+    background-color:transparent;
+    height: auto;
+    width: 900px; 
+    align-items: center;
+    height: 45px;
+    background-color: white;   
+    margin-left:390px ;
+    margin-top: 40px;
+    border: 2.5px solid gray;
+    position:relative;
+    }
+    #sidebar a {
+        display: inline-block;
+        text-decoration: none;
+        font-size:15px;
+        padding: 15px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color:gray;
+        
+        
+    }
+    #sidebar a:hover{
+        color: black;
+
+    }
+    .welcome{
+        display: inline-block;
+        margin-top: 500px;
+    }
+    .welcome img{
+        height: 300px;
+        width: 300px;
+    }
+ 

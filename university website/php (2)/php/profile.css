@@ -1,0 +1,105 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.container h2 {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+
+.profile-image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-image img {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 2px solid #ddd;
+}
+
+
+.details {
+    margin: 20px 0;
+}
+
+.details p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.details p strong {
+    color: #555;
+    display: inline-block;
+    width: 200px; 
+}
+
+
+.logout {
+    display: block;
+    margin: 20px auto;
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #ff5252;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.logout:hover {
+    background-color: #e04848;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.details a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.details a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+    .details p strong {
+        width: 150px; 
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .logout {
+        width: 100%;
+        text-align: center;
+    }
+}
